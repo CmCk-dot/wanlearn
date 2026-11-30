@@ -432,3 +432,6 @@ a:focus-visible,button:focus-visible{outline:4px solid var(--yellow);outline-off
   .nav #site-menu a[aria-current="page"]{border-left-color:var(--yellow);background:rgba(255,255,255,.08)}
 }
 @media(prefers-reduced-motion:reduce){.burger span{transition:none}}
+
+.stage video{width:100%;height:100%;object-fit:cover;display:block}
+.stage{aspect-ratio:16/9}
