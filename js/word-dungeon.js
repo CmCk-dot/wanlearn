@@ -17,8 +17,8 @@
       { n: 'Dungeon Dragon', hp: 110, atk: 14, c: '#1E88D8' } ] }
   ];
   var HEROES = [
-    { src: 'assets/mascot.svg', n: '[Character A name]' },
-    { src: 'assets/mascot2.svg', n: '[Character B name]' }
+    { src: 'assets/character1.png', n: 'cm' },
+    { src: 'assets/character2.png', n: 'ck' }
   ];
   var HERO_MAX = 100;
   var PUNISH = 2;
